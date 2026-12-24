@@ -49,4 +49,6 @@ Owner: [atikurNSU](https://github.com/atikurNSU)
 
 **This is a demo. The SOS button sends no real alert, call or message, and the location is simulated.** In an emergency in Bangladesh call 999.
 
-The original project used Android Studio and Firebase. That original code is not in this repository.
+## License
+
+[MIT](LICENSE)

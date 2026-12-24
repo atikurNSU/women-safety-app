@@ -4,6 +4,7 @@
   "private": true,
   "description": "Hold for SOS, share a simulated location, set a check-in timer or trigger a fake call.",
   "author": "atikurNSU",
+  "license": "MIT",
   "scripts": {
     "start": "node --disable-warning=ExperimentalWarning server.js",
     "test": "node --disable-warning=ExperimentalWarning --test"
