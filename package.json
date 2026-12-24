@@ -1,0 +1,14 @@
+{
+  "name": "women-safety-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hold for SOS, share a simulated location, set a check-in timer or trigger a fake call.",
+  "author": "atikurNSU",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

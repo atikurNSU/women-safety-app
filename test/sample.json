@@ -1,0 +1,31 @@
+{
+ "people": [
+  {
+   "id": "a",
+   "name": "Ammu",
+   "rel": "Mother",
+   "tel": "01555-000101"
+  },
+  {
+   "id": "b",
+   "name": "Rima",
+   "rel": "Roommate",
+   "tel": "01555-000102"
+  }
+ ],
+ "text": "I need help. Please call me now.",
+ "share": false,
+ "alert": {
+  "at": "21:32",
+  "why": "SOS button"
+ },
+ "due": 0,
+ "log": [
+  {
+   "day": "2026-12-24",
+   "at": "21:32",
+   "why": "SOS button",
+   "n": 2
+  }
+ ]
+}
